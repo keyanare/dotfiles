@@ -1,5 +1,5 @@
 # local vars
-source .zshrc.local
+source ~/.zshrc.local
 
 # prompt
 autoload -Uz vcs_info add-zsh-hook
